@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "PLASS Human Anatomy",
+  "short_name": "PLASS Anatomy",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7f3",
+  "theme_color": "#d9e6dc",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
