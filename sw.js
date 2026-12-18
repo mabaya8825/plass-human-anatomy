@@ -1,4 +1,4 @@
-const CACHE='plass-anatomy-shell-4';
+const CACHE='plass-anatomy-shell-5';
 const PREFIX='plass-anatomy-shell-';
 self.addEventListener('install',e=>{
   e.waitUntil(caches.open(CACHE).then(c=>c.addAll(['./','./index.html','./manifest.webmanifest','./icon.svg','./qr-anatomy.svg','./qr-app-manager.svg'].map(url=>new Request(url,{cache:'reload'})))).then(()=>self.skipWaiting()));
